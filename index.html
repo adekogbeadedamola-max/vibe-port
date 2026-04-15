@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adedamola Charles — Portfolio</title>
+    <meta
+      name="description"
+      content="Adedamola Charles — minimal, bold portfolio. Projects, story, and newsletter."
+    />
+    <link rel="preconnect" href="https://api.fontshare.com" />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=nunito@400&f[]=bebas-neue@400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" aria-label="Home">
+          <span class="brand-mark" aria-hidden="true">AC</span>
+          <span class="brand-text">Adedamola Charles</span>
+        </a>
+        <nav class="nav" aria-label="Primary">
+          <a class="nav-link is-active" href="./index.html">Home</a>
+          <a class="nav-link" href="./about.html">About</a>
+          <a class="nav-link" href="./projects.html">Projects</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="content">
+      <section class="section hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Portfolio</p>
+            <h1 class="h1">Adedamola Charles</h1>
+            <p class="lead">
+              Placeholder one-line identity — what you do, who you help, and the outcome you drive.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#newsletter">Join the newsletter</a>
+              <a class="btn btn-ghost" href="./projects.html">See projects</a>
+            </div>
+          </div>
+          <div class="hero-panel" aria-hidden="true">
+            <div class="hero-panel-inner">
+              <p class="panel-title">High-contrast. Minimal. Intentional.</p>
+              <p class="panel-meta">
+                Placeholder highlight line — a crisp value statement that feels premium.
+              </p>
+              <div class="panel-divider"></div>
+              <p class="panel-small">
+                Accent is used sparingly — for buttons, links, and key highlights.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container two-col">
+          <h2 class="h2">Short introduction</h2>
+          <div class="prose">
+            <p>
+              Placeholder paragraph about who you are. Keep it tight — a few sentences that explain
+              what you do and what makes your work distinct.
+            </p>
+            <p>
+              Placeholder sentence with an
+              <a href="./about.html">intentional link to your story</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="h2">Featured projects</h2>
+            <a class="text-link" href="./projects.html">View all</a>
+          </div>
+
+          <div class="cards">
+            <article class="card">
+              <h3 class="h3">Project Placeholder One</h3>
+              <p class="card-text">
+                Short placeholder description — what it is, who it’s for, and the impact.
+              </p>
+              <a class="text-link" href="#">Project link</a>
+            </article>
+
+            <article class="card">
+              <h3 class="h3">Project Placeholder Two</h3>
+              <p class="card-text">
+                Short placeholder description — one confident line, no fluff.
+              </p>
+              <a class="text-link" href="#">Project link</a>
+            </article>
+
+            <article class="card">
+              <h3 class="h3">Project Placeholder Three</h3>
+              <p class="card-text">
+                Short placeholder description — keep it crisp and scannable.
+              </p>
+              <a class="text-link" href="#">Project link</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="newsletter" class="section">
+        <div class="container newsletter">
+          <div class="newsletter-copy">
+            <h2 class="h2">Weekly newsletter</h2>
+            <p class="prose">
+              Placeholder pitch — what people will learn, how often it arrives, and why it’s worth
+              subscribing.
+            </p>
+            <p class="micro">
+              No spam. Unsubscribe anytime. Placeholder reassurance line.
+            </p>
+          </div>
+
+          <form class="newsletter-form" action="#" method="post" aria-label="Newsletter signup">
+            <label class="sr-only" for="email">Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              placeholder="you@example.com"
+              required
+            />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+            <p class="form-hint">Placeholder note — you’ll connect this to your provider later.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-left">© <span id="year"></span> Adedamola Charles</p>
+        <div class="footer-right">
+          <a class="text-link" href="#">Link placeholder</a>
+          <a class="text-link" href="#">Link placeholder</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
